@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>주식회사 두연 (DOOYOUN CORPORATION) - 순수 니켈 및 퍼멀로이 자성소재 전문</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans KR & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Noto Sans KR', 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .font-en {
+            font-family: 'Inter', sans-serif;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fadeIn {
+            animation: fadeIn 0.25s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-[#F8FAFC] text-[#0F2537] antialiased">
+
+    <!-- ===================================================================== -->
+    <!-- TOP CORPORATE BAR (슬로건 및 핵심 연락처) -->
+    <!-- ===================================================================== -->
+    <div class="bg-[#0F172A] text-slate-300 text-xs border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col sm:flex-row items-center justify-between gap-1">
+            <span class="font-medium text-slate-300">정성 · 정확 · 정직 | 일본 다이도 스틸(DAIDO STEEL) 한국 공식 지점 및 파트너 (Since 1988)</span>
+            <div class="flex flex-wrap items-center gap-3 sm:gap-4 text-slate-300 font-medium">
+                <a href="tel:010-7322-3809" class="hover:text-sky-300 transition flex items-center gap-1">
+                    <span class="text-sky-400 font-bold">TEL:</span> 010-7322-3809
+                </a>
+                <span class="text-slate-600">|</span>
+                <span class="flex items-center gap-1">
+                    <span class="text-sky-400 font-bold">FAX:</span> 0504-055-3809
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MAIN HEADER / STICKY NAVIGATION -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo with User Provided Logo Image -->
+            <a href="#" class="flex items-center gap-3 group py-2">
+                <div class="bg-white px-2 py-1.5 rounded-xl border border-slate-200 shadow-sm flex items-center">
+                    <img src="https://placehold.co/240x50/0F2537/FFFFFF?text=DOOYOUN+CORPORATION" 
+                         onerror="this.src='https://placehold.co/240x50/0F2537/FFFFFF?text=DOOYOUN'" 
+                         alt="주식회사 두연 공식 로고" 
+                         class="h-7 sm:h-8 w-auto object-contain">
+                </div>
+                <div class="hidden sm:block">
+                    <span class="text-[11px] font-medium text-slate-500 block">일본 다이도 스틸(DAIDO STEEL) 한국 공식 지점</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-bold text-slate-700">
+                <a href="#about" class="hover:text-[#2B547E] transition py-1">기업소개</a>
+                <a href="#products" class="text-[#0F2537] border-b-2 border-[#2B547E] py-1">취급품목</a>
+            <!-- Action CTA Button & Direct Tel -->
+            <div class="flex items-center gap-3">
+                <a href="tel:010-7322-3809" class="hidden lg:flex flex-col items-end text-right mr-1 group">
+                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">직통 상담 문의</span>
+                    <span class="text-sm font-black font-en text-[#0F172A] group-hover:text-[#1E3A8A] transition">010-7322-3809</span>
+                </a>
+                <button onclick="openQuoteModal('순수 니켈')" class="bg-[#1E3A8A] hover:bg-[#0F172A] text-white px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition shadow-sm flex items-center gap-2">
+                    <i data-lucide="file-text" class="w-4 h-4 text-[#3B82F6]"></i>
+                    <span>견적 및 기술문의</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- HERO SECTION (Navy #0F2537 & Steel Blue #2B547E) -->
+    <!-- ===================================================================== -->
+    <section class="relative bg-gradient-to-br from-[#0F2537] via-[#1B3B5A] to-[#2B547E] text-white overflow-hidden">
+        <!-- Technical Blueprint Grid Overlay -->
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#BAE6FD 1px, transparent 1px); background-size: 26px 26px;"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Left Text Content -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-sky-200 text-xs font-bold tracking-wide">
+                    <span class="w-2 h-2 rounded-full bg-sky-300"></span>
+                    <span>일본 다이도 스틸(DAIDO STEEL) 한국 공식 지점 • Since 1988</span>
+                </div>
+
+                <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-black leading-[1.22] tracking-tight">
+                    고순도 <span class="text-sky-300">순수 니켈(Pure Nickel)</span>과<br>
+                    고투자율 <span class="text-sky-300">퍼멀로이(Permalloy)</span> 전문 공급
+                </h1>
+
+                <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-2xl">
+                    주식회사 두연은 일본 <strong>다이도 스틸(DAIDO STEEL)</strong>의 한국 공식 지점으로서, 1988년 설립 이래 <strong>정성·정확·정직</strong>의 원칙 아래 최고 품질의 특수강 및 퍼멀로이·니켈 소재를 국내 산업 현장에 공급합니다.
+                </p>
+                <div class="pt-2 flex flex-wrap items-center gap-3">
+                    <button onclick="openQuoteModal('순수 니켈')" class="bg-[#3B82F6] hover:bg-blue-500 text-white font-bold px-6 py-3.5 rounded-xl transition shadow-lg flex items-center gap-2 text-sm sm:text-base">
+                        <span>빠른 소재 견적 요청</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                    <a href="tel:010-7322-3809" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold px-5 py-3.5 rounded-xl transition text-sm sm:text-base flex items-center gap-2">
+                        <i data-lucide="phone-call" class="w-4 h-4 text-sky-300"></i>
+                        <span class="font-en">TEL. 010-7322-3809</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Custom High-Precision Industrial SVG Illustration -->
+            <div class="lg:col-span-5">
+                <div class="bg-[#0F2537]/85 backdrop-blur-md border border-white/15 rounded-2xl p-5 sm:p-6 shadow-2xl">
+                    <div class="flex items-center justify-between mb-3 pb-3 border-b border-white/10">
+                        <div>
+                            <span class="text-[11px] font-en font-bold tracking-wider text-sky-300 uppercase block">DAIDO STEEL KOREA BRANCH</span>
+                            <span class="text-sm font-bold text-white">일본 다이도 스틸 한국 공식 지점</span>
+                        </div>
+                        <span class="text-[11px] bg-sky-400/20 border border-sky-300/30 text-sky-200 px-2.5 py-1 rounded-lg font-semibold">Since 1988</span>
+                    </div>
+
+                    <!-- Industrial SVG: Pure Nickel Ingots/Sheets/Cathodes (Left) & Permalloy Toroidal Cores/Shielding Strips (Right) -->
+                    <svg viewBox="0 0 430 250" class="w-full h-auto rounded-xl bg-gradient-to-br from-[#0B1C2A] via-[#10283D] to-[#08131E] p-3 border border-slate-700/80">
+                        <defs>
+                            <linearGradient id="pureNickelSheet" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#F8FAFC"/>
+                                <stop offset="45%" stop-color="#CBD5E1"/>
+                                <stop offset="100%" stop-color="#475569"/>
+                            </linearGradient>
+                            <linearGradient id="cathodeBlock" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#E2E8F0"/>
+                                <stop offset="100%" stop-color="#64748B"/>
+                            </linearGradient>
+                            <linearGradient id="permalloyToroid" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#F1F5F9"/>
+                                <stop offset="50%" stop-color="#38BDF8"/>
+                                <stop offset="100%" stop-color="#2B547E"/>
+                            </linearGradient>
+                            <linearGradient id="shieldStrip" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#BAE6FD"/>
+                                <stop offset="55%" stop-color="#2B547E"/>
+                                <stop offset="100%" stop-color="#0F2537"/>
+                            </linearGradient>
+                        </defs>
+
+                        <!-- Technical Measurement Grid -->
+                        <g stroke="#2B547E" stroke-width="0.6" opacity="0.4">
+                            <line x1="0" y1="45" x2="430" y2="45"/><line x1="0" y1="90" x2="430" y2="90"/>
+                            <line x1="0" y1="135" x2="430" y2="135"/><line x1="0" y1="180" x2="430" y2="180"/>
+                            <line x1="86" y1="0" x2="86" y2="250"/><line x1="172" y1="0" x2="172" y2="250"/>
+                            <line x1="258" y1="0" x2="258" y2="250"/><line x1="344" y1="0" x2="344" y2="250"/>
+                        </g>
+
+                        <!-- LEFT: Pure Nickel Ingots, Sheets & Cathodes -->
+                        <g>
+                            <!-- Pure Nickel Ingot -->
+                            <polygon points="35,56 105,40 132,51 62,67" fill="#F8FAFC"/>
+                            <polygon points="35,56 62,67 62,86 35,75" fill="#94A3B8"/>
+                            <polygon points="62,67 132,51 132,70 62,86" fill="#475569"/>
+
+                            <!-- Nickel Cathode Squares (4x4 / 1x1 Cathode Plates) -->
+                            <rect x="144" y="42" width="22" height="22" rx="2" fill="url(#cathodeBlock)" stroke="#F8FAFC" stroke-width="0.9"/>
+                            <rect x="171" y="42" width="22" height="22" rx="2" fill="url(#cathodeBlock)" stroke="#F8FAFC" stroke-width="0.9"/>
+                            <rect x="144" y="69" width="22" height="22" rx="2" fill="url(#cathodeBlock)" stroke="#CBD5E1" stroke-width="0.9"/>
+                            <rect x="171" y="69" width="22" height="22" rx="2" fill="url(#cathodeBlock)" stroke="#CBD5E1" stroke-width="0.9"/>
+
+                            <!-- Stacked Pure Nickel Sheets -->
+                            <polygon points="24,158 134,128 202,150 92,180" fill="url(#pureNickelSheet)" stroke="#CBD5E1" stroke-width="1"/>
+                            <polygon points="24,144 134,114 202,136 92,166" fill="url(#pureNickelSheet)" stroke="#E2E8F0" stroke-width="1"/>
+                            <polygon points="24,130 134,100 202,122 92,152" fill="url(#pureNickelSheet)" stroke="#FFFFFF" stroke-width="1.2"/>
+
+                            <text x="26" y="202" fill="#F8FAFC" font-size="10.5" font-weight="bold">01. PURE NICKEL (Ni 200 / 201)</text>
+                            <text x="26" y="217" fill="#7DD3FC" font-size="9.5">잉곳 · 판재 · 코일 · 캐소드/펠렛</text>
+                        </g>
+
+                        <!-- Center Technical Divider -->
+                        <line x1="215" y1="22" x2="215" y2="225" stroke="#7DD3FC" stroke-width="1" stroke-dasharray="4 4" opacity="0.55"/>
+
+                        <!-- RIGHT: Permalloy Toroidal Cores & Magnetic Shielding Strips -->
+                        <g>
+                            <!-- Stacked Toroidal Cores -->
+                            <ellipse cx="322" cy="96" rx="46" ry="25" fill="none" stroke="#1E3A5F" stroke-width="13"/>
+                            <ellipse cx="322" cy="84" rx="46" ry="25" fill="none" stroke="url(#permalloyToroid)" stroke-width="13"/>
+                            <ellipse cx="322" cy="84" rx="39" ry="18" fill="none" stroke="#0B1C2A" stroke-width="2"/>
+
+                            <!-- Magnetic Shielding Thin Strip / Coil -->
+                            <path d="M245,152 Q322,126 398,152 L398,168 Q322,142 245,168 Z" fill="url(#shieldStrip)" stroke="#BAE6FD" stroke-width="0.9"/>
+                            <path d="M255,172 Q322,150 388,172" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="3 2"/>
+
+                            <text x="234" y="202" fill="#F8FAFC" font-size="10.5" font-weight="bold">02. PERMALLOY (PC / PB)</text>
+                            <text x="234" y="217" fill="#7DD3FC" font-size="9.5">트로이달 코어 · 자기차폐 박판 스트립</text>
+                        </g>
+                    </svg>
+
+                    <!-- Summary Metrics -->
+                    <div class="grid grid-cols-3 gap-2.5 mt-4 text-center">
+                        <div class="bg-white/5 rounded-xl p-2.5 border border-white/10">
+                            <div class="text-[11px] text-slate-300">설립연도</div>
+                            <div class="text-sm sm:text-base font-extrabold text-white font-en mt-0.5">1988년</div>
+                        </div>
+                        <div class="bg-white/5 rounded-xl p-2.5 border border-white/10">
+                            <div class="text-[11px] text-slate-300">순수 니켈 순도</div>
+                            <div class="text-sm sm:text-base font-extrabold text-sky-300 font-en mt-0.5">Ni ≥ 99.0%</div>
+                        </div>
+                        <div class="bg-white/5 rounded-xl p-2.5 border border-white/10">
+                            <div class="text-[11px] text-slate-300">퍼멀로이 그레이드</div>
+                            <div class="text-sm sm:text-base font-extrabold text-white font-en mt-0.5">PC / PB</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- CORE VALUES STRIP (기업소개: 정성 · 정확 · 정직) -->
+    <!-- ===================================================================== -->
+    <section id="about" class="bg-white border-b border-slate-200 py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-en font-bold text-[#2B547E] uppercase tracking-widest">CORE VALUES • SINCE 1988</span>
+                <h2 class="text-2xl sm:text-3xl font-black text-[#0F2537] mt-1">주식회사 두연의 세 가지 핵심 가치</h2>
+                <p class="text-sm text-slate-600 mt-2">35년 이상의 비철금속 무역·공급 경험을 바탕으로 고객의 공정에 꼭 맞는 정밀 소재를 제공합니다.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 정성 (Sincerity) -->
+                <div class="p-6 rounded-2xl bg-[#F8FAFC] border border-slate-200 hover:border-[#2B547E]/50 transition flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-[#0F2537] text-sky-300 flex items-center justify-center shrink-0">
+                        <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-baseline gap-2">
+                            <h3 class="font-black text-lg text-[#0F2537]">정성</h3>
+                            <span class="text-xs font-en font-bold text-[#2B547E] uppercase">Sincerity</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                            소량 시제품 제작부터 대규모 양산 물량까지, 모든 고객사의 요구 규격과 납기 조건을 세심하고 책임감 있게 대응합니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 정확 (Accuracy) -->
+                <div class="p-6 rounded-2xl bg-[#F8FAFC] border border-slate-200 hover:border-[#2B547E]/50 transition flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-[#0F2537] text-sky-300 flex items-center justify-center shrink-0">
+                        <i data-lucide="crosshair" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-baseline gap-2">
+                            <h3 class="font-black text-lg text-[#0F2537]">정확</h3>
+                            <span class="text-xs font-en font-bold text-[#2B547E] uppercase">Accuracy</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                            순수 니켈(Ni 200/201)의 순도·치수 공차와 퍼멀로이(PC/PB)의 투자율·자기특성 스펙을 정밀하게 검증하여 공급합니다.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 정직 (Honesty) -->
+                <div class="p-6 rounded-2xl bg-[#F8FAFC] border border-slate-200 hover:border-[#2B547E]/50 transition flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-[#0F2537] text-sky-300 flex items-center justify-center shrink-0">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-baseline gap-2">
+                            <h3 class="font-black text-lg text-[#0F2537]">정직</h3>
+                            <span class="text-xs font-en font-bold text-[#2B547E] uppercase">Honesty</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                            검증된 글로벌 제련·압연 제조사의 정품 소재와 투명한 성적서(Mill Sheet) 제공을 통해 장기적인 산업 파트너십을 구축합니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE PRODUCT SHOWCASE ('취급품목') -->
+    <!-- ===================================================================== -->
+    <section id="products" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header & Interactive Filter Tabs -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+            <div>
+                <span class="text-xs font-en font-bold text-[#2B547E] uppercase tracking-widest">CORE PRODUCT LINES</span>
+                <h2 class="text-2xl sm:text-3xl font-black text-[#0F2537] mt-1">취급품목 안내</h2>
+                <p class="text-sm text-slate-600 mt-2">주식회사 두연의 핵심 주력 품목인 <strong>순수 니켈(Pure Nickel)</strong>과 <strong>퍼멀로이(Permalloy)</strong> 상세 규격입니다.</p>
+            </div>
+
+            <!-- Filter Tabs: '전체보기', '순수 니켈 (Pure Nickel)', '퍼멀로이 (Permalloy)' -->
+            <div class="inline-flex flex-wrap bg-white p-1.5 rounded-xl border border-slate-200 shadow-sm self-start md:self-auto gap-1">
+                <button onclick="filterProducts('all')" id="filter-all" class="product-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-[#0F2537] text-white transition">
+                    전체보기
+                </button>
+                <button onclick="filterProducts('nickel')" id="filter-nickel" class="product-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:text-[#0F2537] transition">
+                    순수 니켈 (Pure Nickel)
+                </button>
+                <button onclick="filterProducts('permalloy')" id="filter-permalloy" class="product-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:text-[#0F2537] transition">
+                    퍼멀로이 (Permalloy)
+                </button>
+            </div>
+        </div>
+
+        <!-- Two Product Cards Grid (Cleaned up duplicate card) -->
+        <div id="product-cards-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+            <!-- =============================================================== -->
+            <!-- CARD 1: 순수 니켈 (Pure Nickel - Ni 200 / Ni 201)               -->
+            <!-- =============================================================== -->
+            <article id="card-nickel" class="product-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg transition duration-300 overflow-hidden flex flex-col">
+                <!-- Card Header -->
+                <div class="bg-gradient-to-r from-[#0F2537] to-[#2B547E] p-6 sm:p-8 text-white">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-3 py-1 rounded-full bg-white/15 border border-white/20 text-sky-200 text-xs font-bold">
+                            PRODUCT 01 • 99.0% 이상 고순도 니켈
+                        </span>
+                        <span class="text-xs font-en font-bold text-slate-200">NI 200 / NI 201</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-black tracking-tight">순수 니켈 (Pure Nickel)</h3>
+                    <p class="text-sm font-en text-sky-200 mt-1">Commercially Pure Nickel — Grade Ni 200 / Ni 201</p>
+
+                    <!-- Grade Summary Strip -->
+                    <div class="mt-6 grid grid-cols-2 gap-3 pt-4 border-t border-white/15 text-xs">
+                        <div class="bg-white/10 rounded-xl p-3">
+                            <span class="block text-sky-200 font-en font-bold">Ni 200 (UNS N02200)</span>
+                            <span class="text-white/90 mt-0.5 block">표준 상업용 순수 니켈 (C ≤ 0.15%)</span>
+                        </div>
+                        <div class="bg-white/10 rounded-xl p-3">
+                            <span class="block text-sky-200 font-en font-bold">Ni 201 (UNS N02201)</span>
+                            <span class="text-white/90 mt-0.5 block">저탄소 고순도 니켈 (C ≤ 0.02%, 315℃ 이상 고온용)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Body -->
+                <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-6">
+                    <div class="space-y-5">
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                            <strong>99.0% 이상 고순도 니켈(Ni 200 / Ni 201)</strong> 소재로, 우수한 전기·열전도성과 뛰어난 알칼리 내식성 및 연성·가공성을 겸비하여 이차전지 전극 탭과 정밀 전자·화학 부품에 널리 사용됩니다.
+                        </p>
+
+                        <!-- Key Properties Box -->
+                        <div class="p-4 rounded-xl bg-[#F8FAFC] border border-slate-200">
+                            <div class="text-xs font-bold text-[#0F2537] uppercase mb-1.5 flex items-center gap-1.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-[#2B547E]"></i>
+                                <span>핵심 물성 및 강점</span>
+                            </div>
+                            <p class="text-sm text-slate-700 font-medium">
+                                99.0% 이상 고순도 니켈, 우수한 전기·열전도성, 강알칼리 및 중성 염류 내식성, 탁월한 용접성 및 냉간 가공성
+                            </p>
+                        </div>
+
+                        <!-- Supply Forms & Applications -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div class="p-4 rounded-xl bg-[#F8FAFC] border border-slate-200">
+                                <div class="text-xs font-bold text-[#2B547E] uppercase mb-2">공급 형태 (Supply Forms)</div>
+                                <ul class="text-sm text-slate-800 font-semibold space-y-1.5">
+                                    <li>• 박판 스트립 (Thin Strip)</li>
+                                    <li>• 코일 (Coil)</li>
+                                    <li>• 코어 (Core)</li>
+                                </ul>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-[#F8FAFC] border border-slate-200">
+                                <div class="text-xs font-bold text-[#2B547E] uppercase mb-2">주요 적용 분야 (Applications)</div>
+                                <ul class="text-sm text-slate-800 font-semibold space-y-1.5">
+                                    <li>• 이차전지 전극 및 리드탭</li>
+                                    <li>• 정밀 전자부품 및 전극</li>
+                                    <li>• 화학장치 및 가성소다 설비</li>
+                                    <li>• 도금용 양극재 (Anode)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTA Button -->
+                    <div class="pt-2">
+                        <button onclick="openQuoteModal('순수 니켈 (Pure Nickel)')" class="w-full py-3.5 px-5 rounded-xl bg-[#0F2537] hover:bg-[#2B547E] text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm">
+                            <span>순수 니켈 (Ni 200 / Ni 201) 견적 문의</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- =============================================================== -->
+            <!-- CARD 2: 퍼멀로이 (Permalloy - PC / PB 고투자율 연자성 소재)     -->
+            <!-- =============================================================== -->
+            <article id="card-permalloy" class="product-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg transition duration-300 overflow-hidden flex flex-col">
+                <!-- Card Header -->
+                <div class="bg-gradient-to-r from-[#2B547E] to-[#0F2537] p-6 sm:p-8 text-white">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-3 py-1 rounded-full bg-white/15 border border-white/20 text-sky-200 text-xs font-bold">
+                            PRODUCT 02 • 초고투자율 연자성 소재
+                        </span>
+                        <span class="text-xs font-en font-bold text-slate-200">PC / PB GRADE</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-black tracking-tight">퍼멀로이 (Permalloy)</h3>
+                    <p class="text-sm font-en text-sky-200 mt-1">High-Permeability Soft Magnetic Ni-Fe Alloy — PC / PB</p>
+
+                    <!-- Grade Summary Strip -->
+                    <div class="mt-6 grid grid-cols-2 gap-3 pt-4 border-t border-white/15 text-xs">
+                        <div class="bg-white/10 rounded-xl p-3">
+                            <span class="block text-sky-200 font-en font-bold">PC Permalloy (~78% Ni-Fe)</span>
+                            <span class="text-white/90 mt-0.5 block">초고투자율 · 극저보자력 정밀 차폐용</span>
+                        </div>
+                        <div class="bg-white/10 rounded-xl p-3">
+                            <span class="block text-sky-200 font-en font-bold">PB Permalloy (~45% Ni-Fe)</span>
+                            <span class="text-white/90 mt-0.5 block">고포화자속밀도 · 고투자율 센서·코어용</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Body -->
+                <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-6">
+                    <div class="space-y-5">
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                            <strong>니켈-철(Ni-Fe) 합금 기반의 초고투자율 및 저보자력 연자성 소재</strong>입니다. 미약한 자계에서도 높은 투자율을 발휘하여 첨단 전자기 차폐 실드, 변류기(CT) 코어 및 고정밀 센서 부품의 핵심 소재로 적용됩니다.
+                        </p>
+
+                        <!-- Key Properties Box -->
+                        <div class="p-4 rounded-xl bg-[#F8FAFC] border border-slate-200">
+                            <div class="text-xs font-bold text-[#0F2537] uppercase mb-1.5 flex items-center gap-1.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-[#2B547E]"></i>
+                                <span>핵심 물성 및 강점</span>
+                            </div>
+                            <p class="text-sm text-slate-700 font-medium">
+                                초고투자율(초기·최대 투자율 우수), 저보자력 및 낮은 철손(Core Loss), 탁월한 전자기파 자기차폐(Magnetic Shielding) 성능
+                            </p>
+                        </div>
+
+                        <!-- Supply Forms & Applications -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div class="p-4 rounded-xl bg-[#F8FAFC] border border-slate-200">
+                                <div class="text-xs font-bold text-[#2B547E] uppercase mb-2">공급 형태 (Supply Forms)</div>
+                                <ul class="text-sm text-slate-800 font-semibold space-y-1.5">
+                                    <li>• 박판 스트립 (Thin Strip)</li>
+                                    <li>• 코일 (Coil)</li>
+                                    <li>• 코어 (Core)</li>
+                                </ul>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-[#F8FAFC] border border-slate-200">
+                                <div class="text-xs font-bold text-[#2B547E] uppercase mb-2">주요 적용 분야 (Applications)</div>
+                                <ul class="text-sm text-slate-800 font-semibold space-y-1.5">
+                                    <li>• 자기차폐 실드 (Magnetic Shielding)</li>
+                                    <li>• 변류기 (CT) 코어</li>
+                                    <li>• 토크 센서 (Torque Sensor)</li>
+                                    <li>• 정밀 계측기 및 릴레이</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTA Button -->
+                    <div class="pt-2">
+                        <button onclick="openQuoteModal('퍼멀로이 (Permalloy)')" class="w-full py-3.5 px-5 rounded-xl bg-[#0F2537] hover:bg-[#2B547E] text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm">
+                            <span>퍼멀로이 (PC / PB) 견적 문의</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TECHNICAL COMPARISON TABLE ('주요 제품 물성 및 사양 비교') -->
+    <!-- ===================================================================== -->
+    <section id="comparison" class="bg-white border-t border-slate-200 py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10">
+                <span class="text-xs font-en font-bold text-[#2B547E] uppercase tracking-widest">MATERIAL SPECIFICATION COMPARISON</span>
+                <h2 class="text-2xl sm:text-3xl font-black text-[#0F2537] mt-1">주요 제품 물성 및 사양 비교</h2>
+                <p class="text-sm text-slate-600 mt-2">순수 니켈(Ni 200, Ni 201)과 퍼멀로이(PC, PB) 그레이드별 성분, 핵심 물성, 공급 형태 및 적용 분야를 한눈에 비교하실 수 있습니다.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-x-auto">
+                <table class="w-full text-left border-collapse min-w-[820px]">
+                    <thead>
+                        <tr class="bg-[#0F2537] text-white text-xs sm:text-sm">
+                            <th class="py-4 px-5 font-bold w-48">품목 및 그레이드</th>
+                            <th class="py-4 px-5 font-bold">주요 성분 (Composition)</th>
+                            <th class="py-4 px-5 font-bold">핵심 물성 및 강점 (Key Properties)</th>
+                            <th class="py-4 px-5 font-bold">공급 형태 (Supply Forms)</th>
+                            <th class="py-4 px-5 font-bold">주요 적용 분야 (Applications)</th>
+                            <th class="py-4 px-4 font-bold text-center w-28">견적문의</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 text-sm">
+                        <!-- Row 1: 순수 니켈 (Ni 200) -->
+                        <tr class="hover:bg-[#F8FAFC] transition">
+                            <td class="py-5 px-5">
+                                <span class="font-black text-[#0F2537] block">순수 니켈 (Ni 200)</span>
+                                <span class="text-xs font-en text-[#2B547E] font-semibold">UNS N02200</span>
+                            </td>
+                            <td class="py-5 px-5 text-slate-700 font-medium">Ni ≥ 99.0% (C ≤ 0.15%)</td>
+                            <td class="py-5 px-5 text-slate-700">우수한 전기·열전도성, 상온~315℃ 알칼리 내식성 및 우수한 기계적 강도·가공성</td>
+                            <td class="py-5 px-5 text-slate-600">박판 스트립, 코일, 코어</td>
+                            <td class="py-5 px-5 text-slate-600">이차전지 전극 및 리드탭, 전자부품, 도금용 양극재</td>
+                            <td class="py-5 px-4 text-center">
+                                <button onclick="openQuoteModal('순수 니켈 (Pure Nickel)')" class="px-3 py-1.5 rounded-lg bg-[#0F2537]/10 hover:bg-[#0F2537] text-[#0F2537] hover:text-white text-xs font-bold transition">
+                                    문의하기
+                                </button>
+                            </td>
+                        </tr>
+
+                        <!-- Row 2: 순수 니켈 (Ni 201) -->
+                        <tr class="hover:bg-[#F8FAFC] transition">
+                            <td class="py-5 px-5">
+                                <span class="font-black text-[#0F2537] block">순수 니켈 (Ni 201)</span>
+                                <span class="text-xs font-en text-[#2B547E] font-semibold">UNS N02201 (Low Carbon)</span>
+                            </td>
+                            <td class="py-5 px-5 text-slate-700 font-medium">Ni ≥ 99.0% (저탄소 C ≤ 0.02%)</td>
+                            <td class="py-5 px-5 text-slate-700">탄소 함량 억제로 315℃ 이상 고온에서도 취화 방지, 연성 및 딥드로잉 가공성 우수</td>
+                            <td class="py-5 px-5 text-slate-600">박판 스트립, 코일, 코어</td>
+                            <td class="py-5 px-5 text-slate-600">고온 화학장치, 가성소다 증발기, 정밀 스탬핑 전자부품</td>
+                            <td class="py-5 px-4 text-center">
+                                <button onclick="openQuoteModal('순수 니켈 (Pure Nickel)')" class="px-3 py-1.5 rounded-lg bg-[#0F2537]/10 hover:bg-[#0F2537] text-[#0F2537] hover:text-white text-xs font-bold transition">
+                                    문의하기
+                                </button>
+                            </td>
+                        </tr>
+
+                        <!-- Row 3: 퍼멀로이 (PC Permalloy) -->
+                        <tr class="hover:bg-[#F8FAFC] transition">
+                            <td class="py-5 px-5">
+                                <span class="font-black text-[#0F2537] block">퍼멀로이 (PC)</span>
+                                <span class="text-xs font-en text-[#2B547E] font-semibold">PC Permalloy (~78% Ni)</span>
+                            </td>
+                            <td class="py-5 px-5 text-slate-700 font-medium">Ni 75~80% - Fe (Mo/Cu 미량 첨가)</td>
+                            <td class="py-5 px-5 text-slate-700">최고 수준의 초기·최대 투자율, 극저보자력, 약자계 환경의 탁월한 자기차폐 성능</td>
+                            <td class="py-5 px-5 text-slate-600">박판 스트립, 코일, 코어</td>
+                            <td class="py-5 px-5 text-slate-600">자기차폐 실드(Magnetic Shielding), 고정밀 변류기(CT) 코어</td>
+                            <td class="py-5 px-4 text-center">
+                                <button onclick="openQuoteModal('퍼멀로이 (Permalloy)')" class="px-3 py-1.5 rounded-lg bg-[#2B547E]/15 hover:bg-[#2B547E] text-[#2B547E] hover:text-white text-xs font-bold transition">
+                                    문의하기
+                                </button>
+                            </td>
+                        </tr>
+
+                        <!-- Row 4: 퍼멀로이 (PB Permalloy) -->
+                        <tr class="hover:bg-[#F8FAFC] transition">
+                            <td class="py-5 px-5">
+                                <span class="font-black text-[#0F2537] block">퍼멀로이 (PB)</span>
+                                <span class="text-xs font-en text-[#2B547E] font-semibold">PB Permalloy (~45% Ni)</span>
+                            </td>
+                            <td class="py-5 px-5 text-slate-700 font-medium">Ni 45~50% - Fe 연자성 합금</td>
+                            <td class="py-5 px-5 text-slate-700">높은 포화자속밀도(Bs)와 우수한 투자율의 균형, 낮은 코어 손실 및 양호한 가공성</td>
+                            <td class="py-5 px-5 text-slate-600">박판 스트립, 코일, 코어</td>
+                            <td class="py-5 px-5 text-slate-600">토크 센서, 정밀 계측기, 릴레이 코어, 쵸크 코일</td>
+                            <td class="py-5 px-4 text-center">
+                                <button onclick="openQuoteModal('퍼멀로이 (Permalloy)')" class="px-3 py-1.5 rounded-lg bg-[#2B547E]/15 hover:bg-[#2B547E] text-[#2B547E] hover:text-white text-xs font-bold transition">
+                                    문의하기
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- COMPANY LOCATION & FOOTER ('오시는 길' 및 기업 정보) -->
+    <!-- ===================================================================== -->
+    <footer id="location" class="bg-[#0F2537] text-slate-300 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <!-- Company Info & Address -->
+                <div class="lg:col-span-7 space-y-4">
+                    <div class="flex items-center gap-3 text-white">
+                        <div class="bg-white px-3 py-1.5 rounded-xl border border-slate-700 shadow-sm flex items-center">
+                            <span class="text-[#0F2537] font-black text-base tracking-tight font-en">DOOYOUN</span>
+                        </div>
+                        <div>
+                            <span class="text-lg font-black tracking-tight">주식회사 두연</span>
+                            <span class="text-xs font-en text-sky-300 font-semibold block">DAIDO STEEL KOREA BRANCH</span>
+                        </div>
+                    </div>
+                    <div class="pt-2 space-y-2 text-sm text-slate-300">
+                        <p class="flex items-start gap-2.5">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-[#3B82F6] shrink-0 mt-1"></i>
+                            <span><strong>본사 주소:</strong> 경기도 수원시 팔달구 덕영대로 923-10, 617호 (매산로1가, 비전포에버)</span>
+                        </p>
+                        <p class="flex items-start gap-2.5">
+                            <i data-lucide="phone" class="w-4 h-4 text-[#3B82F6] shrink-0 mt-1"></i>
+                            <span><strong>대표 연락처:</strong> <a href="tel:010-7322-3809" class="hover:text-white underline decoration-slate-600 underline-offset-4">TEL. 010-7322-3809</a> &nbsp;|&nbsp; <strong>FAX.</strong> 0504-055-3809</span>
+                        </p>
+                        <p class="flex items-start gap-2.5">
+                            <i data-lucide="layers" class="w-4 h-4 text-[#3B82F6] shrink-0 mt-1"></i>
+                            <span><strong>공식 파트너:</strong> 일본 다이도 스틸(DAIDO STEEL) 한국 공식 지점 | 순수 니켈 및 퍼멀로이 전문</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Quick Inquiry Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-en font-bold text-[#3B82F6] uppercase tracking-wider">DIRECT INQUIRY</span>
+                            <span class="text-xs text-slate-400">신속 규격 · 단가 회신</span>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-white">순수 니켈 · 퍼멀로이 견적 및 기술 상담</h3>
+                        <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                            필요하신 그레이드(Ni 200/201, PC/PB), 규격 및 예상 수량을 남겨주시거나 직통 전화·팩스로 문의하시면 빠르게 회신드립니다.
+                        </p>
+                        <div class="bg-slate-950/70 border border-slate-800 rounded-xl px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm">
+                            <a href="tel:010-7322-3809" class="font-bold text-white hover:text-sky-300 transition flex items-center gap-1.5">
+                                <i data-lucide="phone" class="w-4 h-4 text-[#3B82F6]"></i>
+                                <span>TEL: 010-7322-3809</span>
+                            </a>
+                            <span class="font-bold text-slate-300 flex items-center gap-1.5">
+                                <i data-lucide="printer" class="w-4 h-4 text-[#3B82F6]"></i>
+                                <span>FAX: 0504-055-3809</span>
+                            </span>
+                        </div>
+                        <div class="flex flex-wrap gap-2.5 pt-1">
+                            <button onclick="openQuoteModal('순수 니켈')" class="flex-1 py-2.5 px-4 rounded-xl bg-[#3B82F6] hover:bg-blue-500 text-white text-xs sm:text-sm font-bold transition">
+                                순수 니켈 견적 문의
+                            </button>
+                            <button onclick="openQuoteModal('퍼멀로이 소재')" class="flex-1 py-2.5 px-4 rounded-xl bg-[#1E3A8A] hover:bg-blue-800 text-white text-xs sm:text-sm font-bold border border-blue-500/30 transition">
+                                퍼멀로이 견적 문의
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-slate-400">
+                <p>© 1988–2026 주식회사 두연 (DAIDO STEEL KOREA BRANCH). All rights reserved.</p>
+                <p>정성 · 정확 · 정직 | 일본 다이도 스틸 한국 지점 및 특수소재 전문 공급</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE QUOTE MODAL ('견적 문의') -->
+    <!-- ===================================================================== -->
+    <div id="quote-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#0F2537]/75 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden animate-fadeIn">
+            <!-- Modal Header -->
+            <div class="bg-[#0F172A] text-white px-6 py-4 flex items-center justify-between">
+                <div>
+                    <span class="text-[11px] font-en text-[#3B82F6] font-bold uppercase tracking-wider">DOOYOUN QUOTATION</span>
+                    <h3 class="text-lg font-extrabold">주식회사 두연 간편 견적 및 기술문의</h3>
+                    <p class="text-[11px] text-slate-300 mt-0.5">직통 TEL: <span class="text-sky-300 font-bold">010-7322-3809</span> &nbsp;|&nbsp; FAX: <span class="text-sky-300 font-bold">0504-055-3809</span></p>
+                </div>
+                <button onclick="closeQuoteModal()" class="text-slate-400 hover:text-white p-1.5 rounded-lg transition" aria-label="닫기">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Quote Form -->
+            <form id="quote-form" onsubmit="submitQuoteForm(event)" class="p-6 space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1.5">문의 품목 선택 *</label>
+                    <select id="quote-category" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-[#0F2537] focus:outline-none focus:ring-2 focus:ring-[#2B547E] bg-[#F8FAFC]">
+                        <option value="순수 니켈 (Pure Nickel)">순수 니켈 (Pure Nickel — Ni 200 / Ni 201)</option>
+                        <option value="퍼멀로이 (Permalloy)">퍼멀로이 (Permalloy — PC / PB 연자성 소재)</option>
+                        <option value="기타 문의">기타 문의 (복합 규격 및 기술 상담)</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">회사명 *</label>
+                        <input type="text" id="quote-company" placeholder="예: (주)한국정밀소재" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2B547E]">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">담당자명 *</label>
+                        <input type="text" id="quote-person" placeholder="예: 홍길동 팀장" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2B547E]">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">연락처 (전화번호 또는 이메일) *</label>
+                    <input type="text" id="quote-contact" placeholder="예: 010-1234-5678 / buyer@company.co.kr" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2B547E]">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">희망 규격 및 수량 *</label>
+                    <input type="text" id="quote-spec" placeholder="예: Ni 201 코일 0.2T x 150W / 100kg 또는 PC 스트립 0.35T" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2B547E]">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">추가 요청사항 (선택)</label>
+                    <textarea id="quote-note" rows="2" placeholder="적용 분야(이차전지 리드탭, 자기차폐 실드, CT 코어 등) 및 희망 납기를 남겨주세요." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#2B547E]"></textarea>
+                </div>
+
+                <div class="pt-2 flex items-center justify-end gap-2">
+                    <button type="button" onclick="closeQuoteModal()" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-600 text-sm font-bold hover:bg-slate-50 transition">
+                        취소
+                    </button>
+                    <button type="submit" class="px-6 py-2.5 rounded-xl bg-[#0F2537] hover:bg-[#2B547E] text-white text-sm font-bold shadow-md transition">
+                        견적 문의 접수
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- CONFIRMATION TOAST NOTIFICATION -->
+    <!-- ===================================================================== -->
+    <div id="confirmation-toast" class="fixed bottom-6 right-6 z-50 hidden max-w-md w-full sm:w-auto bg-[#0F2537] text-white border border-slate-700 rounded-2xl p-4 shadow-2xl animate-fadeIn">
+        <div class="flex items-start gap-3">
+            <div class="w-9 h-9 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center shrink-0 mt-0.5">
+                <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+            </div>
+            <div class="flex-1 pr-2">
+                <h4 class="text-sm font-extrabold text-white">견적 문의가 정상 접수되었습니다</h4>
+                <p id="toast-message" class="text-xs text-slate-200 mt-1 leading-relaxed"></p>
+            </div>
+            <button onclick="hideToast()" class="text-slate-400 hover:text-white p-1" aria-label="알림 닫기">
+                <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT INTERACTIVITY -->
+    <!-- ===================================================================== -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // 1. Product Showcase Filter Tabs ('전체보기', '순수 니켈 (Pure Nickel)', '퍼멀로이 (Permalloy)')
+        function filterProducts(filterType) {
+            const nickelCard = document.getElementById('card-nickel');
+            const permalloyCard = document.getElementById('card-permalloy');
+            const grid = document.getElementById('product-cards-grid');
+
+            ['all', 'nickel', 'permalloy'].forEach(type => {
+                const btn = document.getElementById(`filter-${type}`);
+                if (type === filterType) {
+                    btn.className = "product-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-[#0F2537] text-white transition";
+                } else {
+                    btn.className = "product-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-medium text-slate-600 hover:text-[#0F2537] transition";
+                }
+            });
+
+            if (filterType === 'all') {
+                nickelCard.classList.remove('hidden');
+                permalloyCard.classList.remove('hidden');
+                grid.className = "grid grid-cols-1 lg:grid-cols-2 gap-8";
+            } else if (filterType === 'nickel') {
+                nickelCard.classList.remove('hidden');
+                permalloyCard.classList.add('hidden');
+                grid.className = "grid grid-cols-1 max-w-3xl mx-auto gap-8";
+            } else if (filterType === 'permalloy') {
+                nickelCard.classList.add('hidden');
+                permalloyCard.classList.remove('hidden');
+                grid.className = "grid grid-cols-1 max-w-3xl mx-auto gap-8";
+            }
+        }
+
+        // 2. Quote Modal Control
+        function openQuoteModal(defaultCategory) {
+            const modal = document.getElementById('quote-modal');
+            const categorySelect = document.getElementById('quote-category');
+
+            if (defaultCategory) {
+                categorySelect.value = defaultCategory;
+            }
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeQuoteModal() {
+            const modal = document.getElementById('quote-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // 3. Form Submission & Confirmation Toast
+        let toastTimeout;
+        function submitQuoteForm(event) {
+            event.preventDefault();
+
+            const category = document.getElementById('quote-category').value;
+            const company = document.getElementById('quote-company').value;
+            const person = document.getElementById('quote-person').value;
+            const spec = document.getElementById('quote-spec').value;
+
+            document.getElementById('quote-form').reset();
+            closeQuoteModal();
+
+            const toast = document.getElementById('confirmation-toast');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.innerHTML = `<strong>${company} (${person})</strong>님의 <strong>[${category}]</strong> 문의(${spec})가 접수되었습니다. 담당자 확인 후 신속히 연락드리겠습니다.`;
+
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                hideToast();
+            }, 6000);
+        }
+
+        function hideToast() {
+            document.getElementById('confirmation-toast').classList.add('hidden');
+        }
+
+        // Close modal when clicking outside dialog
+        document.getElementById('quote-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeQuoteModal();
+            }
+        });
+    </script>
+</body>
+</html>
